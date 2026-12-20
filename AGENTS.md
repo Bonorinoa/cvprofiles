@@ -15,6 +15,8 @@ SCORE → RESTRICT → IDENTIFY → REPORT
 - **IDENTIFY:** compute slacks, the admissible set `M*`, and the headline range `[L,U]`.
 - **REPORT:** produce JSON/HTML audit artifacts a non-coder can inspect.
 
+**Intellectual lineage & notation (from retired `cvprofiles/SOUL.md`):** measurement is a disciplined projection of high-dimensional reality (Dell–Rambachan frame), moving Leamer-style specification uncertainty from regression specs to measurement functions disciplined by researcher-stated moment inequalities — not variance-based GSA, not OVB on a fixed regressor, and not a claim that "all of economics is just inequalities." Compact notation: menu $M = \{m_j\}$, restrictions $r \in R$ as $E[g_r(m(X), V; \theta_r)] \ge 0$, sample slacks $s_r(m_j)$, admissible set $M^* = \{m : s_r \ge 0\ \forall r\}$, construct-identified set $B^* = \{\beta(m) : m \in M^*\}$, reported as $[L,U]$ with conservative inference and $\theta$-grids.
+
 ## Non-negotiable scientific and package locks
 
 - The engine is **score-agnostic and model-free**. No LLM client belongs in the package/import graph.
